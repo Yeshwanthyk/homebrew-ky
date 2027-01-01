@@ -2,27 +2,27 @@
 class Ky < Formula
   desc "Your own durable agent on your Cloudflare account"
   homepage "https://github.com/Yeshwanthyk/ky-durable"
-  version "0.2.16"
+  version "0.2.17"
 
   on_macos do
     on_arm do
-      url "https://github.com/Yeshwanthyk/ky-durable/releases/download/v0.2.16/ky-darwin-arm64.tar.gz"
-      sha256 "bfbf2a0b1e69476a02e3d285ff33bea5c9f8294197cab05c8a3919f4b4ff99b9"
+      url "https://github.com/Yeshwanthyk/ky-durable/releases/download/v0.2.17/ky-darwin-arm64.tar.gz"
+      sha256 "fa4d5ae9934edd5943d89bbbd6278fb176a529cf1f42434a8b5b63ebefb0cecf"
     end
     on_intel do
-      url "https://github.com/Yeshwanthyk/ky-durable/releases/download/v0.2.16/ky-darwin-x64.tar.gz"
-      sha256 "8e752a19f9ba6344a0a2ea1b630a73c2b28f9acb26d1ddae096fe06b213a4ae7"
+      url "https://github.com/Yeshwanthyk/ky-durable/releases/download/v0.2.17/ky-darwin-x64.tar.gz"
+      sha256 "cd55ac9e0eb0ac5d0dc9203d70309631b12e8cd24408e60ecd998883b6e3b592"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Yeshwanthyk/ky-durable/releases/download/v0.2.16/ky-linux-arm64.tar.gz"
-      sha256 "62d0576d9a1c8f378f1b392bc87c12f21bb058f6cb071392f98e7b32a3942109"
+      url "https://github.com/Yeshwanthyk/ky-durable/releases/download/v0.2.17/ky-linux-arm64.tar.gz"
+      sha256 "276fc630821504a4d1908a84f66088bf64c95b16d7dfc9f344a2ce58fe160b65"
     end
     on_intel do
-      url "https://github.com/Yeshwanthyk/ky-durable/releases/download/v0.2.16/ky-linux-x64.tar.gz"
-      sha256 "23c40312c2abe241aecfda0372777a4edae091cf89b9a3437bae48e8af2b3c10"
+      url "https://github.com/Yeshwanthyk/ky-durable/releases/download/v0.2.17/ky-linux-x64.tar.gz"
+      sha256 "497123ccd4908afc97498cf296e67a2cac0084b4467e337e34e95a0d3a6d5f2c"
     end
   end
 
